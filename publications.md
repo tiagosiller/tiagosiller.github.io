@@ -1,6 +1,6 @@
 <html style="background-color: #000020" >
 
-  # Publications
+Publications
 
 (2026) [Generic Singularities in Elliptic Refractive Systems](https://doi.org/10.20944/preprints202603.0254.v1) (preprint) <br>
 
