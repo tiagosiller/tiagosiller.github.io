@@ -21,7 +21,7 @@ Personal e-mail: [tiagoemiliosiller@hotmail.com](mailto:tiagoemiliosiller@hotmai
 
 # Links
 
-(Publications)[https://tiagosiller.github.io/publications]
+[List of publications](https://tiagosiller.github.io/publications)
 
 
 
