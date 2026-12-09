@@ -1,4 +1,4 @@
-<html style="background-color: #000020, foreground-color: #004000" >
+<html style="background-color: #000020>
 
   # Publications
 
