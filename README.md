@@ -1,13 +1,3 @@
-
-
-<body>
-body {
-  background: #101010
-  bbbbbbbbb
-}
-aaaaaaaa
-</body>
-  
 # Main Page
 
 Welcome to my page. 
