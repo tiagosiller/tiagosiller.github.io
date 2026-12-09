@@ -1,3 +1,7 @@
+body {
+  background: #FFEBEE
+}
+
 # Main Page
 
 Welcome to my page. 
